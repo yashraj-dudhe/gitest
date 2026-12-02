@@ -1,2 +1,3 @@
 login page v1
 validate email
+show error on bad password
